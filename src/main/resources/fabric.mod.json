@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "nacoes",
+	"version": "${version}",
+	"name": "Nacoes",
+	"description": "Nacoes permanentes com prefixo no TAB, chat e por cima da cabeca, homes (/sethome, /home), base da nacao (/teamhome) e /rtp.",
+	"authors": ["O Rei Manda"],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["pt.rei.nacoes.NacoesMod"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
